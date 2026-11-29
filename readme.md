@@ -1,16 +1,12 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/obsidian-hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/obsidian-hero-light.svg" />
-    <img alt="MD Touhidul Islam — Founder of The Hidden Shelf" src="assets/obsidian-hero-dark.svg" width="100%" />
-  </picture>
+  <img src="assets/profile-visuals/header.svg" alt="" width="100%" />
 </div>
 
 # MD Touhidul Islam
 
 **Founder, Developer, Writer & Researcher** · [The Hidden Shelf](https://www.thehiddenshelfbd.com/)
 
-## About Me
+## <img src="assets/profile-visuals/about.svg" alt="" width="26" height="26" /> About Me
 
 I am Touhidul Islam, the founder of The Hidden Shelf. I have a natural curiosity about a wide range of subjects, and much of what I do has grown out of that curiosity. Over time, my interests have taken me in different directions, many of which have gradually become part of my professional life.
 
@@ -18,7 +14,7 @@ I prefer not to define myself by a single profession or field of interest. I enj
 
 Most of what I have learned has come through practical experience, independent study, and working on my own initiatives. This profile reflects a part of that journey.
 
-## The Hidden Shelf
+## <img src="assets/profile-visuals/ths.svg" alt="" width="26" height="26" /> The Hidden Shelf
 
 [The Hidden Shelf](https://www.thehiddenshelfbd.com/) is an independent initiative I founded with the intention of making knowledge more accessible to Bengali-speaking readers.
 
@@ -38,7 +34,7 @@ Over time, I intend to develop The Hidden Shelf into a comprehensive Bengali-lan
 
 Rather than limiting it to the publication and distribution of books, the long-term objective is to create a place where people can access knowledge, understand it more deeply, and apply what they learn.
 
-## Technology & Engineering
+## <img src="assets/profile-visuals/tech.svg" alt="" width="26" height="26" /> Technology & Engineering
 
 Technology occupies a significant part of my professional life. My involvement with software development has grown primarily through working on my own projects, where different requirements have naturally led me to work with different technologies.
 
@@ -52,31 +48,39 @@ My technical interests extend beyond conventional web development. They include 
 
 The following is an overview of the technologies I work with, together with those I intend to incorporate into future projects.
 
-### Programming Languages
+### <img src="assets/profile-visuals/languages.svg" alt="" width="20" height="20" /> Programming Languages
 
 **Current use:** TypeScript, JavaScript, Python, SQL, HTML5, CSS3.
 
+<img src="assets/profile-visuals/logo-typescript.svg" alt="TypeScript" title="TypeScript" width="26" height="26" /> &nbsp; <img src="assets/profile-visuals/logo-python.svg" alt="Python" title="Python" width="26" height="26" />
+
 **Further exploration:** Rust, Go, C++.
 
-### Frontend Engineering
+### <img src="assets/profile-visuals/frontend.svg" alt="" width="20" height="20" /> Frontend Engineering
 
 **Current use:** React, Vite, Tailwind CSS, shadcn/ui, Radix UI, React Router, Zustand, TanStack Query, Zod.
 
+<img src="assets/profile-visuals/logo-react.svg" alt="React" title="React" width="26" height="26" />
+
 **Further exploration:** Next.js, SvelteKit, Astro, WebAssembly.
 
-### Backend Engineering
+### <img src="assets/profile-visuals/backend.svg" alt="" width="20" height="20" /> Backend Engineering
 
 **Current use:** Node.js, FastAPI, Flask, Pydantic, Uvicorn, Gunicorn, HTTPX, REST APIs.
 
+<img src="assets/profile-visuals/logo-nodejs.svg" alt="Node.js" title="Node.js" width="26" height="26" />
+
 **Further exploration:** NestJS, Express.js, GraphQL, gRPC, WebSockets.
 
-### Database & Data Engineering
+### <img src="assets/profile-visuals/database.svg" alt="" width="20" height="20" /> Database & Data Engineering
 
 **Current use:** PostgreSQL, Supabase, SQLite, FTS5.
 
+<img src="assets/profile-visuals/logo-supabase.svg" alt="Supabase" title="Supabase" width="26" height="26" />
+
 **Further exploration:** Redis, MongoDB, DuckDB, ClickHouse, pgvector, Qdrant.
 
-### Artificial Intelligence
+### <img src="assets/profile-visuals/ai.svg" alt="" width="20" height="20" /> Artificial Intelligence
 
 **AI Applications & Assistants**
 
@@ -98,55 +102,55 @@ Ollama, LM Studio, llama.cpp, vLLM.
 
 Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), tool calling, AI agents, embeddings, fine-tuning, multimodal systems, and model evaluation.
 
-### Graphics & Creative Engineering
+### <img src="assets/profile-visuals/graphics.svg" alt="" width="20" height="20" /> Graphics & Creative Engineering
 
 **Current use:** Three.js, GSAP, Framer Motion, SVG, Recharts.
 
 **Further exploration:** React Three Fiber, WebGL, WebGPU, GLSL, WGSL, PixiJS, D3.js.
 
-### Mobile & Desktop Development
+### <img src="assets/profile-visuals/mobile.svg" alt="" width="20" height="20" /> Mobile & Desktop Development
 
 **Current focus:** Progressive Web Apps, Service Workers, Web App Manifest.
 
 **Further exploration:** React Native, Expo, Flutter, Tauri, Electron, SwiftUI.
 
-### Cloud & Infrastructure
+### <img src="assets/profile-visuals/cloud.svg" alt="" width="20" height="20" /> Cloud & Infrastructure
 
 **Current use:** Vercel, Supabase, GitHub.
 
 **Further exploration:** Amazon Web Services, Google Cloud, Cloudflare, Docker, Kubernetes, Terraform, Nginx.
 
-### Automation & System Integration
+### <img src="assets/profile-visuals/automation.svg" alt="" width="20" height="20" /> Automation & System Integration
 
 **Current use:** n8n, APScheduler, Telegram Bot API.
 
 **Further exploration:** Temporal, Celery, RabbitMQ, Apache Kafka, event-driven systems.
 
-### Media & Video Engineering
+### <img src="assets/profile-visuals/media.svg" alt="" width="20" height="20" /> Media & Video Engineering
 
 **Current work and experimentation:** Remotion, HyperFrames, FFmpeg, GSAP.
 
 **Further exploration:** WebCodecs, Web Audio API, OpenCV, Whisper, text-to-speech systems.
 
-### Digital Publishing & Document Engineering
+### <img src="assets/profile-visuals/publishing.svg" alt="" width="20" height="20" /> Digital Publishing & Document Engineering
 
 **Current use:** Tiptap, WeasyPrint, Jinja2, PyPDF, Pillow, SheetJS.
 
 **Further exploration:** ProseMirror, EPUB.js, PDF.js, Pandoc, LaTeX, Typst.
 
-### Application Security
+### <img src="assets/profile-visuals/security.svg" alt="" width="20" height="20" /> Application Security
 
 **Current areas of work:** Authentication, input validation, data encryption, AES-GCM.
 
 **Further exploration:** OAuth 2.0, OpenID Connect, OWASP standards, role-based access control, Zero Trust architecture.
 
-### Software & Systems Architecture
+### <img src="assets/profile-visuals/architecture.svg" alt="" width="20" height="20" /> Software & Systems Architecture
 
 Modular architecture, API integration, persistent data systems, versioned data, and automated workflows.
 
 Further areas of interest include microservices, distributed systems, clean architecture, domain-driven design, and event sourcing.
 
-### Development Tools & Quality Assurance
+### <img src="assets/profile-visuals/qa.svg" alt="" width="20" height="20" /> Development Tools & Quality Assurance
 
 **Current use:** Git, GitHub, Playwright, Vitest, Pytest, ESLint, Testing Library, esbuild, Node.js Test Runner.
 
@@ -154,7 +158,7 @@ Further areas of interest include microservices, distributed systems, clean arch
 
 This collection continues to evolve as I encounter new requirements, develop new projects, and become familiar with different approaches to software development.
 
-## Philosophy & Long-Term Perspective
+## <img src="assets/profile-visuals/philosophy.svg" alt="" width="26" height="26" /> Philosophy & Long-Term Perspective
 
 I value independent thinking, intellectual curiosity, and the freedom to explore ideas without being restricted by conventional boundaries. At the same time, I recognise the importance of remaining open to different perspectives and being willing to reconsider my own understanding as I learn more.
 
@@ -167,5 +171,7 @@ I do not expect my interests or the nature of my work to remain unchanged over t
 ---
 
 <div align="center">
-  <a href="https://www.thehiddenshelfbd.com/">The Hidden Shelf</a>
+  <a href="https://www.thehiddenshelfbd.com/"><img src="assets/profile-visuals/web.svg" alt="" width="20" height="20" /> The Hidden Shelf</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/touhid-io/"><img src="assets/profile-visuals/linkedin.svg" alt="" width="20" height="20" /> LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:i.touhid10000@gmail.com"><img src="assets/profile-visuals/email.svg" alt="" width="20" height="20" /> Email</a>
 </div>
