@@ -28,6 +28,12 @@ Much of the platform is developed specifically around our own requirements. The 
 
 We are also developing a Progressive Web App (PWA) to provide readers with a dedicated environment for accessing books, audiobooks, and educational content. Alongside the main platform, several internal tools are being developed to support translation, editorial work, document processing, and digital publishing.
 
+<div align="center">
+  <img src="assets/THS-PWA-enhanced.png" alt="THS Bangladesh — Progressive Web App dashboard" width="100%" />
+  <br />
+  <sub>THS Bangladesh — Progressive Web App</sub>
+</div>
+
 THS Bangladesh is already operational, with a growing readership and an expanding collection of publications. However, much of what I envision for the platform is still under development.
 
 Over time, I intend to develop THS Bangladesh into a comprehensive Bengali-language knowledge and learning platform, bringing together a substantial digital library, audiobooks, educational resources, and interactive learning tools within a single environment.
