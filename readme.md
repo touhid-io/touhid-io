@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="assets/hero.svg" alt="MD Touhidul Islam — Founder of The Hidden Shelf, Developer, Writer, Researcher" width="100%" />
+</div>
 
 # MD Touhidul Islam
 
@@ -26,6 +29,8 @@ Beyond my primary venture, I develop independent projects, explore emerging tech
 
 ## Selected Projects
 
+<img src="assets/ths.svg" alt="The Hidden Shelf — flagship product" width="100%" />
+
 ### The Hidden Shelf
 
 **Founder | Digital Publishing & Education**
@@ -42,108 +47,129 @@ My responsibilities span product development, technical architecture, user exper
 
 [Visit The Hidden Shelf](https://www.thehiddenshelfbd.com/)
 
-### Global Intelligence Engine
-
-An independent research system under development for geopolitical analysis, historical research, evidence management, and structured forecasting.
-
-The system maintains a persistent research archive with source-linked records, versioned information, full-text search, reproducible reports, and backup and recovery mechanisms.
-
-**Technology Stack:**
-
-`Node.js` `TypeScript` `SQLite` `FTS5` `Telegram Bot API` `Node.js Test Runner`
-
-### Writing Engine
-
-A software project focused on writing workflows, AI-assisted content production, rich-text editing, content management, and task scheduling.
-
-**Technology Stack:**
-
-`React` `TypeScript` `Python` `FastAPI` `Supabase` `Gemini API` `Tiptap` `Zustand` `APScheduler`
-
-### Dimension 404
-
-An experimental web project exploring interactive visual experiences through 3D graphics, animation, and creative web development.
-
-**Technology Stack:**
-
-`JavaScript` `Three.js` `GSAP` `esbuild`
-
-[View Repository](https://github.com/touhid-io/dimension-404)
-
-### Digital Publishing & Document Tools
-
-A collection of applications and experiments for document translation, eBook assembly, PDF generation, content formatting, and publishing automation.
-
-**Technology Stack:**
-
-`Python` `Flask` `FastAPI` `Jinja2` `WeasyPrint` `PyPDF` `Pillow`
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/gie.svg" alt="Global Intelligence Engine" width="100%" />
+<h3>Global Intelligence Engine</h3>
+<p>An independent research system under development for geopolitical analysis, historical research, evidence management, and structured forecasting.</p>
+<p>The system maintains a persistent research archive with source-linked records, versioned information, full-text search, reproducible reports, and backup and recovery mechanisms.</p>
+<p><strong>Technology Stack:</strong></p>
+<p><code>Node.js</code> <code>TypeScript</code> <code>SQLite</code> <code>FTS5</code> <code>Telegram Bot API</code> <code>Node.js Test Runner</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/writing.svg" alt="Writing Engine" width="100%" />
+<h3>Writing Engine</h3>
+<p>A software project focused on writing workflows, AI-assisted content production, rich-text editing, content management, and task scheduling.</p>
+<p><strong>Technology Stack:</strong></p>
+<p><code>React</code> <code>TypeScript</code> <code>Python</code> <code>FastAPI</code> <code>Supabase</code> <code>Gemini API</code> <code>Tiptap</code> <code>Zustand</code> <code>APScheduler</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/dimension.svg" alt="Dimension 404" width="100%" />
+<h3>Dimension 404</h3>
+<p>An experimental web project exploring interactive visual experiences through 3D graphics, animation, and creative web development.</p>
+<p><strong>Technology Stack:</strong></p>
+<p><code>JavaScript</code> <code>Three.js</code> <code>GSAP</code> <code>esbuild</code></p>
+<p><a href="https://github.com/touhid-io/dimension-404">View Repository</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/publishing.svg" alt="Digital Publishing and Document Tools" width="100%" />
+<h3>Digital Publishing &amp; Document Tools</h3>
+<p>A collection of applications and experiments for document translation, eBook assembly, PDF generation, content formatting, and publishing automation.</p>
+<p><strong>Technology Stack:</strong></p>
+<p><code>Python</code> <code>Flask</code> <code>FastAPI</code> <code>Jinja2</code> <code>WeasyPrint</code> <code>PyPDF</code> <code>Pillow</code></p>
+</td>
+</tr>
+</table>
 
 ---
 
 ## Technologies I Work With
 
-### Programming Languages
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-
-### Frontend Development
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
-![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-
-React Router · Zustand · Tiptap · Zod · Progressive Web Apps
-
-### Backend & API Development
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-
-REST APIs · Uvicorn · Gunicorn · APScheduler · HTTPX
-
-### Databases & Infrastructure
-
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-### Artificial Intelligence & Automation
-
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-1A73E8?style=flat-square&logo=google&logoColor=white)
-
-LLM Integration · Prompt Engineering · Structured Outputs · Content Automation · Document Translation · Research Workflows
-
-### Animation & Creative Development
-
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=gsap&logoColor=black)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-
-Interactive 3D Graphics · Motion Design · Data Visualization · Recharts · esbuild
-
-### Document Processing & Publishing
-
-Jinja2 · WeasyPrint · PyPDF · Pillow · SheetJS · PDF Generation · Rich-text Editing
-
-### Testing & Code Quality
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
-
-Unit Testing · Integration Testing · End-to-End Testing · Type Checking
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Programming Languages</h3>
+<p>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" />
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" />
+<img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" />
+</p>
+</td>
+<td width="50%" valign="top">
+<h3>Frontend Development</h3>
+<p>
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" />
+<img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" />
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" />
+<img alt="shadcn/ui" src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&amp;logo=shadcnui&amp;logoColor=white" />
+<img alt="Radix UI" src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&amp;logo=radixui&amp;logoColor=white" />
+<img alt="TanStack Query" src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&amp;logo=reactquery&amp;logoColor=white" />
+</p>
+<p>React Router · Zustand · Tiptap · Zod · Progressive Web Apps</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Backend &amp; API Development</h3>
+<p>
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" />
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" />
+<img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat-square&amp;logo=flask&amp;logoColor=white" />
+<img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&amp;logo=pydantic&amp;logoColor=white" />
+</p>
+<p>REST APIs · Uvicorn · Gunicorn · APScheduler · HTTPX</p>
+</td>
+<td width="50%" valign="top">
+<h3>Databases &amp; Infrastructure</h3>
+<p>
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&amp;logo=supabase&amp;logoColor=white" />
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" />
+<img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" />
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" />
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" />
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Artificial Intelligence &amp; Automation</h3>
+<p>
+<img alt="Google Gemini" src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" />
+<img alt="Google AI Studio" src="https://img.shields.io/badge/Google_AI_Studio-1A73E8?style=flat-square&amp;logo=google&amp;logoColor=white" />
+</p>
+<p>LLM Integration · Prompt Engineering · Structured Outputs · Content Automation · Document Translation · Research Workflows</p>
+</td>
+<td width="50%" valign="top">
+<h3>Animation &amp; Creative Development</h3>
+<p>
+<img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=flat-square&amp;logo=threedotjs&amp;logoColor=white" />
+<img alt="GSAP" src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&amp;logo=gsap&amp;logoColor=black" />
+<img alt="Framer Motion" src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&amp;logo=framer&amp;logoColor=white" />
+</p>
+<p>Interactive 3D Graphics · Motion Design · Data Visualization · Recharts · esbuild</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Document Processing &amp; Publishing</h3>
+<p>Jinja2 · WeasyPrint · PyPDF · Pillow · SheetJS · PDF Generation · Rich-text Editing</p>
+</td>
+<td width="50%" valign="top">
+<h3>Testing &amp; Code Quality</h3>
+<p>
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&amp;logo=playwright&amp;logoColor=white" />
+<img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&amp;logo=vitest&amp;logoColor=white" />
+<img alt="Pytest" src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" />
+<img alt="ESLint" src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&amp;logo=eslint&amp;logoColor=white" />
+</p>
+<p>Unit Testing · Integration Testing · End-to-End Testing · Type Checking</p>
+</td>
+</tr>
+</table>
 
 ---
 
