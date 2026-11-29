@@ -28,6 +28,8 @@ We are currently developing a Progressive Web App (PWA) that brings together our
   <sub>THS Bangladesh: Progressive Web App, currently under development.</sub>
 </div>
 
+<br />
+
 While the business is already operational, the platform continues to evolve. The long-term objective is to develop THS Bangladesh into a comprehensive Bengali-language knowledge and learning platform.
 
 ## Technology & Engineering
