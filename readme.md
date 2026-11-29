@@ -11,7 +11,7 @@ Founder of [The Hidden Shelf](https://www.thehiddenshelfbd.com/) · Bangladesh
 
 <img src="assets/obsidian-about.svg" alt="About Me" width="100%" />
 
-I am a developer, writer, researcher, and founder based in Bangladesh. Much of my work revolves around software development and digital publishing, with a particular focus on building applications and tools for my own projects and business.
+I am a developer, writer, researcher, and the founder of The Hidden Shelf. Much of my work revolves around software development and digital publishing, with a particular focus on building applications and tools for my own projects and business.
 
 I work on web interfaces, backend services, APIs, database systems, and software that helps automate repetitive tasks. My experience also includes integrating language models into writing and translation tools, processing documents, and exploring interactive graphics and animation.
 
@@ -27,16 +27,42 @@ Our work brings together digital books, audiobooks, reading applications, educat
 
 My role spans product development, technical architecture, user experience, content strategy, and business operations. The platform is built using modern web technologies, with ongoing development of its progressive web application and supporting tools.
 
-| Application layer | Technologies |
-| :--- | :--- |
-| Web application | React, TypeScript, Vite, Tailwind CSS |
-| Interface & motion | shadcn/ui, Radix UI, Framer Motion |
-| Data & application state | Supabase, TanStack Query |
-| Editorial tools | Tiptap |
-| Progressive web application | Vite PWA |
-| Testing | Vitest, Playwright |
+<div align="center">
 
-[Visit The Hidden Shelf](https://www.thehiddenshelfbd.com/)
+<h3>Built with</h3>
+<sub>THE HIDDEN SHELF / TECHNOLOGY ARCHITECTURE</sub>
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="24%" valign="middle"><b>APPLICATION</b></td>
+<td width="76%" valign="middle"><img alt="React" src="https://img.shields.io/badge/React-14243D?style=for-the-badge&amp;logo=react&amp;logoColor=91B5FF" />
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-14243D?style=for-the-badge&amp;logo=typescript&amp;logoColor=91B5FF" />
+<img alt="Vite" src="https://img.shields.io/badge/Vite-14243D?style=for-the-badge&amp;logo=vite&amp;logoColor=91B5FF" />
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-14243D?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=91B5FF" /></td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><b>USER INTERFACE</b></td>
+<td width="76%" valign="middle"><img alt="shadcn/ui" src="https://img.shields.io/badge/shadcn%2Fui-14243D?style=for-the-badge&amp;logo=shadcnui&amp;logoColor=91B5FF" />
+<img alt="Radix UI" src="https://img.shields.io/badge/Radix%20UI-14243D?style=for-the-badge&amp;logo=radixui&amp;logoColor=91B5FF" />
+<img alt="Framer Motion" src="https://img.shields.io/badge/Framer%20Motion-14243D?style=for-the-badge&amp;logo=framer&amp;logoColor=91B5FF" /></td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><b>DATA &amp; CONTENT</b></td>
+<td width="76%" valign="middle"><img alt="Supabase" src="https://img.shields.io/badge/Supabase-14243D?style=for-the-badge&amp;logo=supabase&amp;logoColor=91B5FF" />
+<img alt="TanStack Query" src="https://img.shields.io/badge/TanStack%20Query-14243D?style=for-the-badge&amp;logo=reactquery&amp;logoColor=91B5FF" />
+<img alt="Tiptap" src="https://img.shields.io/badge/Tiptap-14243D?style=for-the-badge&amp;logo=tiptap&amp;logoColor=91B5FF" /></td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><b>PWA &amp; QUALITY</b></td>
+<td width="76%" valign="middle"><img alt="Vite PWA" src="https://img.shields.io/badge/Vite%20PWA-14243D?style=for-the-badge&amp;logo=pwa&amp;logoColor=91B5FF" />
+<img alt="Vitest" src="https://img.shields.io/badge/Vitest-14243D?style=for-the-badge&amp;logo=vitest&amp;logoColor=91B5FF" />
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-14243D?style=for-the-badge&amp;logo=playwright&amp;logoColor=91B5FF" /></td>
+</tr>
+</table>
+
+<p align="center"><a href="https://www.thehiddenshelfbd.com/"><img alt="Visit The Hidden Shelf" src="https://img.shields.io/badge/Visit_The_Hidden_Shelf-2456A5?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a></p>
 
 ## Technology Stack
 
