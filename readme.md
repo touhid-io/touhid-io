@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/a_sleek_modern_hero_banner_graphic_in_a_wide_land.png" alt="Touhid — Researcher, Writer, Programmer" width="100%" />
+  <img src="assets/a_sleek_modern_hero_banner_graphic_in_a_wide_land.png" alt="Touhid: Researcher, Writer, Programmer" width="100%" />
 </div>
 
 # MD Touhidul Islam
@@ -16,29 +16,19 @@ Most of what I have learned has come through practical experience, independent s
 
 ## THS Bangladesh
 
-THS Bangladesh is an independent initiative I founded with the intention of making knowledge more accessible to Bengali-speaking readers.
+THS Bangladesh is an independent venture I founded to make knowledge more accessible to Bengali-speaking readers. What began with a small collection of books has gradually evolved into a broader digital publishing and learning platform.
 
-The idea behind it came from a simple observation: many valuable books remain inaccessible to a large number of people, whether because of language barriers, the complexity of the original material, or the way the information is presented. I wanted to create a platform that addresses these limitations without compromising the depth of the original ideas.
+My involvement extends across the development of the platform, its technical infrastructure, publishing processes, and overall business operations.
 
-THS Bangladesh began with a small collection of books and has gradually developed into a broader digital publishing and learning platform. Its approach combines Bengali translations, detailed explanations, practical analysis, and audiobooks within a dedicated digital reading environment.
-
-My involvement extends across nearly every aspect of its development, from defining the initial concept and planning its business model to designing the platform, developing its technical infrastructure, and establishing its publishing processes.
-
-Much of the platform is developed specifically around our own requirements. The web application is built with React and TypeScript, using Vite, Tailwind CSS, shadcn/ui, and Radix UI. Supabase and PostgreSQL form the foundation of its backend and database infrastructure, while technologies such as Tiptap, TanStack Query, and Framer Motion support various aspects of the application.
-
-We are also developing a Progressive Web App (PWA) to provide readers with a dedicated environment for accessing books, audiobooks, and educational content. Alongside the main platform, several internal tools are being developed to support translation, editorial work, document processing, and digital publishing.
+We are currently developing a Progressive Web App (PWA) that brings together our digital library, audiobooks, magazine, educational resources, and affiliate programme. The application is built primarily with React, TypeScript, Vite, Tailwind CSS, and Supabase.
 
 <div align="center">
-  <img src="assets/THS-PWA-enhanced.png" alt="THS Bangladesh — Progressive Web App dashboard" width="100%" />
+  <img src="assets/THS-PWA-enhanced.png" alt="THS Bangladesh: Progressive Web App dashboard" width="100%" />
   <br />
-  <sub>THS Bangladesh — Progressive Web App</sub>
+  <sub>THS Bangladesh: Progressive Web App, currently under development.</sub>
 </div>
 
-THS Bangladesh is already operational, with a growing readership and an expanding collection of publications. However, much of what I envision for the platform is still under development.
-
-Over time, I intend to develop THS Bangladesh into a comprehensive Bengali-language knowledge and learning platform, bringing together a substantial digital library, audiobooks, educational resources, and interactive learning tools within a single environment.
-
-Rather than limiting it to the publication and distribution of books, the long-term objective is to create a place where people can access knowledge, understand it more deeply, and apply what they learn.
+While the business is already operational, the platform continues to evolve. The long-term objective is to develop THS Bangladesh into a comprehensive Bengali-language knowledge and learning platform.
 
 ## Technology & Engineering
 
