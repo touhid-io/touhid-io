@@ -6,7 +6,7 @@
 
 **Founder, Developer, Writer & Researcher** · [The Hidden Shelf](https://www.thehiddenshelfbd.com/)
 
-## <img src="assets/profile-visuals/about.svg" alt="" width="26" height="26" /> About Me
+## About Me
 
 I am Touhidul Islam, the founder of The Hidden Shelf. I have a natural curiosity about a wide range of subjects, and much of what I do has grown out of that curiosity. Over time, my interests have taken me in different directions, many of which have gradually become part of my professional life.
 
@@ -14,7 +14,7 @@ I prefer not to define myself by a single profession or field of interest. I enj
 
 Most of what I have learned has come through practical experience, independent study, and working on my own initiatives. This profile reflects a part of that journey.
 
-## <img src="assets/profile-visuals/ths.svg" alt="" width="26" height="26" /> The Hidden Shelf
+## The Hidden Shelf
 
 [The Hidden Shelf](https://www.thehiddenshelfbd.com/) is an independent initiative I founded with the intention of making knowledge more accessible to Bengali-speaking readers.
 
@@ -34,7 +34,7 @@ Over time, I intend to develop The Hidden Shelf into a comprehensive Bengali-lan
 
 Rather than limiting it to the publication and distribution of books, the long-term objective is to create a place where people can access knowledge, understand it more deeply, and apply what they learn.
 
-## <img src="assets/profile-visuals/tech.svg" alt="" width="26" height="26" /> Technology & Engineering
+## Technology & Engineering
 
 Technology occupies a significant part of my professional life. My involvement with software development has grown primarily through working on my own projects, where different requirements have naturally led me to work with different technologies.
 
@@ -48,117 +48,130 @@ My technical interests extend beyond conventional web development. They include 
 
 The following is an overview of the technologies I work with, together with those I intend to incorporate into future projects.
 
-### <img src="assets/profile-visuals/languages.svg" alt="" width="20" height="20" /> Programming Languages
-
-**Current use:** TypeScript, JavaScript, Python, SQL, HTML5, CSS3.
-
-<img src="assets/profile-visuals/logo-typescript.svg" alt="TypeScript" title="TypeScript" width="26" height="26" /> &nbsp; <img src="assets/profile-visuals/logo-python.svg" alt="Python" title="Python" width="26" height="26" />
-
-**Further exploration:** Rust, Go, C++.
-
-### <img src="assets/profile-visuals/frontend.svg" alt="" width="20" height="20" /> Frontend Engineering
-
-**Current use:** React, Vite, Tailwind CSS, shadcn/ui, Radix UI, React Router, Zustand, TanStack Query, Zod.
-
-<img src="assets/profile-visuals/logo-react.svg" alt="React" title="React" width="26" height="26" />
-
-**Further exploration:** Next.js, SvelteKit, Astro, WebAssembly.
-
-### <img src="assets/profile-visuals/backend.svg" alt="" width="20" height="20" /> Backend Engineering
-
-**Current use:** Node.js, FastAPI, Flask, Pydantic, Uvicorn, Gunicorn, HTTPX, REST APIs.
-
-<img src="assets/profile-visuals/logo-nodejs.svg" alt="Node.js" title="Node.js" width="26" height="26" />
-
-**Further exploration:** NestJS, Express.js, GraphQL, gRPC, WebSockets.
-
-### <img src="assets/profile-visuals/database.svg" alt="" width="20" height="20" /> Database & Data Engineering
-
-**Current use:** PostgreSQL, Supabase, SQLite, FTS5.
-
-<img src="assets/profile-visuals/logo-supabase.svg" alt="Supabase" title="Supabase" width="26" height="26" />
-
-**Further exploration:** Redis, MongoDB, DuckDB, ClickHouse, pgvector, Qdrant.
-
-### <img src="assets/profile-visuals/ai.svg" alt="" width="20" height="20" /> Artificial Intelligence
-
-**AI Applications & Assistants**
-
-ChatGPT, Claude, Gemini, Perplexity.
-
-**AI APIs & Model Providers**
-
-Gemini API, with further interest in OpenAI API, Anthropic API, DeepSeek API, Mistral API, and xAI API.
-
-**AI Development Frameworks**
-
-PyTorch, TensorFlow, Hugging Face Transformers, LangChain, LangGraph, LlamaIndex, and Vercel AI SDK are among the technologies I intend to explore further.
-
-**Local AI & Model Inference**
-
-Ollama, LM Studio, llama.cpp, vLLM.
-
-**AI Engineering & Research**
-
-Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), tool calling, AI agents, embeddings, fine-tuning, multimodal systems, and model evaluation.
-
-### <img src="assets/profile-visuals/graphics.svg" alt="" width="20" height="20" /> Graphics & Creative Engineering
-
-**Current use:** Three.js, GSAP, Framer Motion, SVG, Recharts.
-
-**Further exploration:** React Three Fiber, WebGL, WebGPU, GLSL, WGSL, PixiJS, D3.js.
-
-### <img src="assets/profile-visuals/mobile.svg" alt="" width="20" height="20" /> Mobile & Desktop Development
-
-**Current focus:** Progressive Web Apps, Service Workers, Web App Manifest.
-
-**Further exploration:** React Native, Expo, Flutter, Tauri, Electron, SwiftUI.
-
-### <img src="assets/profile-visuals/cloud.svg" alt="" width="20" height="20" /> Cloud & Infrastructure
-
-**Current use:** Vercel, Supabase, GitHub.
-
-**Further exploration:** Amazon Web Services, Google Cloud, Cloudflare, Docker, Kubernetes, Terraform, Nginx.
-
-### <img src="assets/profile-visuals/automation.svg" alt="" width="20" height="20" /> Automation & System Integration
-
-**Current use:** n8n, APScheduler, Telegram Bot API.
-
-**Further exploration:** Temporal, Celery, RabbitMQ, Apache Kafka, event-driven systems.
-
-### <img src="assets/profile-visuals/media.svg" alt="" width="20" height="20" /> Media & Video Engineering
-
-**Current work and experimentation:** Remotion, HyperFrames, FFmpeg, GSAP.
-
-**Further exploration:** WebCodecs, Web Audio API, OpenCV, Whisper, text-to-speech systems.
-
-### <img src="assets/profile-visuals/publishing.svg" alt="" width="20" height="20" /> Digital Publishing & Document Engineering
-
-**Current use:** Tiptap, WeasyPrint, Jinja2, PyPDF, Pillow, SheetJS.
-
-**Further exploration:** ProseMirror, EPUB.js, PDF.js, Pandoc, LaTeX, Typst.
-
-### <img src="assets/profile-visuals/security.svg" alt="" width="20" height="20" /> Application Security
-
-**Current areas of work:** Authentication, input validation, data encryption, AES-GCM.
-
-**Further exploration:** OAuth 2.0, OpenID Connect, OWASP standards, role-based access control, Zero Trust architecture.
-
-### <img src="assets/profile-visuals/architecture.svg" alt="" width="20" height="20" /> Software & Systems Architecture
-
-Modular architecture, API integration, persistent data systems, versioned data, and automated workflows.
-
-Further areas of interest include microservices, distributed systems, clean architecture, domain-driven design, and event sourcing.
-
-### <img src="assets/profile-visuals/qa.svg" alt="" width="20" height="20" /> Development Tools & Quality Assurance
-
-**Current use:** Git, GitHub, Playwright, Vitest, Pytest, ESLint, Testing Library, esbuild, Node.js Test Runner.
-
-**Further exploration:** GitHub Actions, OpenTelemetry, Grafana, Prometheus, Sentry.
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="28%" align="left">Technology Domain</th>
+      <th width="72%" align="left">Technologies &amp; Frameworks</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/languages.svg" alt="" width="20" height="20" /><br /><strong>Programming Languages</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current use:</strong> TypeScript, JavaScript, Python, SQL, HTML5, CSS3.</p>
+      <p><img src="assets/profile-visuals/logo-typescript.svg" alt="TypeScript" title="TypeScript" width="26" height="26" /> &nbsp; <img src="assets/profile-visuals/logo-python.svg" alt="Python" title="Python" width="26" height="26" /></p>
+      <p><strong>Further exploration:</strong> Rust, Go, C++.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/frontend.svg" alt="" width="20" height="20" /><br /><strong>Frontend Engineering</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current use:</strong> React, Vite, Tailwind CSS, shadcn/ui, Radix UI, React Router, Zustand, TanStack Query, Zod.</p>
+      <p><img src="assets/profile-visuals/logo-react.svg" alt="React" title="React" width="26" height="26" /></p>
+      <p><strong>Further exploration:</strong> Next.js, SvelteKit, Astro, WebAssembly.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/backend.svg" alt="" width="20" height="20" /><br /><strong>Backend Engineering</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current use:</strong> Node.js, FastAPI, Flask, Pydantic, Uvicorn, Gunicorn, HTTPX, REST APIs.</p>
+      <p><img src="assets/profile-visuals/logo-nodejs.svg" alt="Node.js" title="Node.js" width="26" height="26" /></p>
+      <p><strong>Further exploration:</strong> NestJS, Express.js, GraphQL, gRPC, WebSockets.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/database.svg" alt="" width="20" height="20" /><br /><strong>Database &amp; Data Engineering</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current use:</strong> PostgreSQL, Supabase, SQLite, FTS5.</p>
+      <p><img src="assets/profile-visuals/logo-supabase.svg" alt="Supabase" title="Supabase" width="26" height="26" /></p>
+      <p><strong>Further exploration:</strong> Redis, MongoDB, DuckDB, ClickHouse, pgvector, Qdrant.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/ai.svg" alt="" width="20" height="20" /><br /><strong>Artificial Intelligence</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>AI Applications &amp; Assistants</strong></p>
+      <p>ChatGPT, Claude, Gemini, Perplexity.</p>
+      <p><strong>AI APIs &amp; Model Providers</strong></p>
+      <p>Gemini API, with further interest in OpenAI API, Anthropic API, DeepSeek API, Mistral API, and xAI API.</p>
+      <p><strong>AI Development Frameworks</strong></p>
+      <p>PyTorch, TensorFlow, Hugging Face Transformers, LangChain, LangGraph, LlamaIndex, and Vercel AI SDK are among the technologies I intend to explore further.</p>
+      <p><strong>Local AI &amp; Model Inference</strong></p>
+      <p>Ollama, LM Studio, llama.cpp, vLLM.</p>
+      <p><strong>AI Engineering &amp; Research</strong></p>
+      <p>Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), tool calling, AI agents, embeddings, fine-tuning, multimodal systems, and model evaluation.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/graphics.svg" alt="" width="20" height="20" /><br /><strong>Graphics &amp; Creative Engineering</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current use:</strong> Three.js, GSAP, Framer Motion, SVG, Recharts.</p>
+      <p><strong>Further exploration:</strong> React Three Fiber, WebGL, WebGPU, GLSL, WGSL, PixiJS, D3.js.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/mobile.svg" alt="" width="20" height="20" /><br /><strong>Mobile &amp; Desktop Development</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current focus:</strong> Progressive Web Apps, Service Workers, Web App Manifest.</p>
+      <p><strong>Further exploration:</strong> React Native, Expo, Flutter, Tauri, Electron, SwiftUI.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/cloud.svg" alt="" width="20" height="20" /><br /><strong>Cloud &amp; Infrastructure</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current use:</strong> Vercel, Supabase, GitHub.</p>
+      <p><strong>Further exploration:</strong> Amazon Web Services, Google Cloud, Cloudflare, Docker, Kubernetes, Terraform, Nginx.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/automation.svg" alt="" width="20" height="20" /><br /><strong>Automation &amp; System Integration</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current use:</strong> n8n, APScheduler, Telegram Bot API.</p>
+      <p><strong>Further exploration:</strong> Temporal, Celery, RabbitMQ, Apache Kafka, event-driven systems.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/media.svg" alt="" width="20" height="20" /><br /><strong>Media &amp; Video Engineering</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current work and experimentation:</strong> Remotion, HyperFrames, FFmpeg, GSAP.</p>
+      <p><strong>Further exploration:</strong> WebCodecs, Web Audio API, OpenCV, Whisper, text-to-speech systems.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/publishing.svg" alt="" width="20" height="20" /><br /><strong>Digital Publishing &amp; Document Engineering</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current use:</strong> Tiptap, WeasyPrint, Jinja2, PyPDF, Pillow, SheetJS.</p>
+      <p><strong>Further exploration:</strong> ProseMirror, EPUB.js, PDF.js, Pandoc, LaTeX, Typst.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/security.svg" alt="" width="20" height="20" /><br /><strong>Application Security</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current areas of work:</strong> Authentication, input validation, data encryption, AES-GCM.</p>
+      <p><strong>Further exploration:</strong> OAuth 2.0, OpenID Connect, OWASP standards, role-based access control, Zero Trust architecture.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/architecture.svg" alt="" width="20" height="20" /><br /><strong>Software &amp; Systems Architecture</strong></td>
+    <td width="72%" valign="top">
+      <p>Modular architecture, API integration, persistent data systems, versioned data, and automated workflows.</p>
+      <p>Further areas of interest include microservices, distributed systems, clean architecture, domain-driven design, and event sourcing.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top"><img src="assets/profile-visuals/qa.svg" alt="" width="20" height="20" /><br /><strong>Development Tools &amp; Quality Assurance</strong></td>
+    <td width="72%" valign="top">
+      <p><strong>Current use:</strong> Git, GitHub, Playwright, Vitest, Pytest, ESLint, Testing Library, esbuild, Node.js Test Runner.</p>
+      <p><strong>Further exploration:</strong> GitHub Actions, OpenTelemetry, Grafana, Prometheus, Sentry.</p>
+    </td>
+  </tr>
+  </tbody>
+</table>
 
 This collection continues to evolve as I encounter new requirements, develop new projects, and become familiar with different approaches to software development.
 
-## <img src="assets/profile-visuals/philosophy.svg" alt="" width="26" height="26" /> Philosophy & Long-Term Perspective
+## Philosophy & Long-Term Perspective
 
 I value independent thinking, intellectual curiosity, and the freedom to explore ideas without being restricted by conventional boundaries. At the same time, I recognise the importance of remaining open to different perspectives and being willing to reconsider my own understanding as I learn more.
 
