@@ -8,7 +8,7 @@
 
 ## About Me
 
-I am Touhidul Islam, the founder of THS Bangladesh. I have a natural curiosity about a wide range of subjects, and much of what I do has grown out of that curiosity. Over time, my interests have taken me in different directions, many of which have gradually become part of my professional life.
+I am Touhid, the founder of THS Bangladesh. I have a natural curiosity about a wide range of subjects and much of what I do has grown out of that curiosity. Over time, my interests have taken me in different directions, many of which have gradually become part of my professional life.
 
 I prefer not to define myself by a single profession or field of interest. I enjoy learning independently, understanding things in depth, and exploring ideas beyond what is immediately familiar to me.
 
