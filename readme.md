@@ -10,17 +10,17 @@
 
 I am Touhid, the founder of THS Bangladesh. I have a natural curiosity about a wide range of subjects and much of what I do has grown out of that curiosity. Over time, my interests have taken me in different directions, many of which have gradually become part of my professional life.
 
-I prefer not to define myself by a single profession or field of interest. I enjoy learning independently, understanding things in depth, and exploring ideas beyond what is immediately familiar to me.
+I prefer not to define myself by a single profession or field of interest. I enjoy learning independently, understanding things in depth and exploring ideas beyond what is immediately familiar to me.
 
-Most of what I have learned has come through practical experience, independent study, and working on my own initiatives. This profile reflects a part of that journey.
+Most of what I have learned has come through practical experience, independent study and working on my own initiatives. This profile reflects a part of that journey.
 
 ## THS Bangladesh
 
 THS Bangladesh is an independent venture I founded to make knowledge more accessible to Bengali-speaking readers. What began with a small collection of books has gradually evolved into a broader digital publishing and learning platform.
 
-My involvement extends across the development of the platform, its technical infrastructure, publishing processes, and overall business operations.
+My involvement extends across the development of the platform, its technical infrastructure, publishing processes and overall business operations.
 
-We are currently developing a Progressive Web App (PWA) that brings together our digital library, audiobooks, magazine, educational resources, and affiliate programme. The application is built primarily with React, TypeScript, Vite, Tailwind CSS, and Supabase.
+We are currently developing a Progressive Web App (PWA) that brings together our digital library, audiobooks, magazine, educational resources and affiliate programme. The application is built primarily with React, TypeScript, Vite, Tailwind CSS and Supabase.
 
 <div align="center">
   <img src="assets/THS-PWA-enhanced.png" alt="THS Bangladesh: Progressive Web App dashboard" width="100%" />
@@ -36,13 +36,13 @@ While the business is already operational, the platform continues to evolve. The
 
 Technology occupies a significant part of my professional life. My involvement with software development has grown primarily through working on my own projects, where different requirements have naturally led me to work with different technologies.
 
-I approach software development as a process that extends beyond writing code. Understanding the requirements of a project, choosing appropriate technologies, designing its architecture, managing the relationship between different components, and maintaining the system over time are all important parts of the work.
+I approach software development as a process that extends beyond writing code. Understanding the requirements of a project, choosing appropriate technologies, designing its architecture, managing the relationship between different components and maintaining the system over time are all important parts of the work.
 
 I do not restrict myself to a particular programming language, framework, or development environment. The choice of technology largely depends on what a project requires and how it is intended to develop over time.
 
-Artificial intelligence has also become an important part of my development process. I use AI extensively throughout different stages of software development, from initial research and planning to implementation, testing, and refinement. I am equally interested in its application within software itself, particularly where it can simplify complex processes and extend the capabilities of an existing system.
+Artificial intelligence has also become an important part of my development process. I use AI extensively throughout different stages of software development, from initial research and planning to implementation, testing and refinement. I am equally interested in its application within software itself, particularly where it can simplify complex processes and extend the capabilities of an existing system.
 
-My technical interests extend beyond conventional web development. They include software architecture, database systems, artificial intelligence, application infrastructure, interactive graphics, programmatic media production, and the technologies that support digital publishing.
+My technical interests extend beyond conventional web development. They include software architecture, database systems, artificial intelligence, application infrastructure, interactive graphics, programmatic media production and the technologies that support digital publishing.
 
 The following is an overview of the technologies I work with, together with those I intend to incorporate into future projects.
 
@@ -88,11 +88,11 @@ The following is an overview of the technologies I work with, together with thos
       <p><strong>AI Applications &amp; Assistants</strong></p>
       <p>ChatGPT, Claude, Gemini, Perplexity.</p>
       <p><strong>AI Development Frameworks</strong></p>
-      <p>PyTorch, TensorFlow, Hugging Face Transformers, LangChain, LangGraph, LlamaIndex, and Vercel AI SDK are among the technologies I intend to explore further.</p>
+      <p>PyTorch, TensorFlow, Hugging Face Transformers, LangChain, LangGraph, LlamaIndex and Vercel AI SDK are among the technologies I intend to explore further.</p>
       <p><strong>Local AI &amp; Model Inference</strong></p>
       <p>Ollama, LM Studio, llama.cpp, vLLM.</p>
       <p><strong>AI Engineering &amp; Research</strong></p>
-      <p>Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), tool calling, AI agents, embeddings, fine-tuning, multimodal systems, and model evaluation.</p>
+      <p>Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), tool calling, AI agents, embeddings, fine-tuning, multimodal systems and model evaluation.</p>
     </td>
   </tr>
   <tr>
@@ -147,8 +147,8 @@ The following is an overview of the technologies I work with, together with thos
   <tr>
     <td width="28%" valign="top"><img src="assets/profile-visuals/architecture.svg" alt="" width="20" height="20" /><br /><strong>Software &amp; Systems Architecture</strong></td>
     <td width="72%" valign="top">
-      <p>Modular architecture, API integration, persistent data systems, versioned data, and automated workflows.</p>
-      <p>Further areas of interest include microservices, distributed systems, clean architecture, domain-driven design, and event sourcing.</p>
+      <p>Modular architecture, API integration, persistent data systems, versioned data and automated workflows.</p>
+      <p>Further areas of interest include microservices, distributed systems, clean architecture, domain-driven design and event sourcing.</p>
     </td>
   </tr>
   <tr>
@@ -161,22 +161,22 @@ The following is an overview of the technologies I work with, together with thos
   </tbody>
 </table>
 
-This collection continues to evolve as I encounter new requirements, develop new projects, and become familiar with different approaches to software development.
+This collection continues to evolve as I encounter new requirements, develop new projects and become familiar with different approaches to software development.
 
 ## Philosophy & Long-Term Perspective
 
-I value independent thinking, intellectual curiosity, and the freedom to explore ideas without being restricted by conventional boundaries. At the same time, I recognise the importance of remaining open to different perspectives and being willing to reconsider my own understanding as I learn more.
+I value independent thinking, intellectual curiosity and the freedom to explore ideas without being restricted by conventional boundaries. At the same time, I recognise the importance of remaining open to different perspectives and being willing to reconsider my own understanding as I learn more.
 
-I see technology primarily as a means of bringing ideas into reality. Its value, in my view, lies not merely in its sophistication, but in what it enables us to understand, create, and accomplish.
+I see technology primarily as a means of bringing ideas into reality. Its value, in my view, lies not merely in its sophistication, but in what it enables us to understand, create and accomplish.
 
-When it comes to my own work, I tend to think in terms of years rather than months. I prefer to develop things gradually, allowing room for experimentation, refinement, and changes in direction as my understanding evolves.
+When it comes to my own work, I tend to think in terms of years rather than months. I prefer to develop things gradually, allowing room for experimentation, refinement and changes in direction as my understanding evolves.
 
 I do not expect my interests or the nature of my work to remain unchanged over time. I would rather allow them to develop naturally through experience, while continuing to learn and build things that I consider worthwhile.
 
 ---
 
 <div align="center">
-  <a href="https://www.thehiddenshelfbd.com/"><img src="assets/profile-visuals/web.svg" alt="" width="20" height="20" /> THS Bangladesh</a> &nbsp;·&nbsp;
+  <a href="mailto:i.touhid10000@gmail.com"><img src="assets/profile-visuals/email.svg" alt="" width="20" height="20" /> Email</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/touhid-io/"><img src="assets/profile-visuals/linkedin.svg" alt="" width="20" height="20" /> LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:i.touhid10000@gmail.com"><img src="assets/profile-visuals/email.svg" alt="" width="20" height="20" /> Email</a>
+  <a href="https://www.thehiddenshelfbd.com/"><img src="assets/profile-visuals/web.svg" alt="" width="20" height="20" /> THS Bangladesh</a>
 </div>
