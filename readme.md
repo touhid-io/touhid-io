@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/a_sleek_modern_hero_banner_graphic_in_a_wide_land.png" alt="Touhid: Researcher, Writer, Programmer" width="100%" />
+  <img src="assets/drilldown.jpeg" alt="Touhid: Researcher, Writer, Programmer" width="100%" />
 </div>
 
 # MD Touhidul Islam
